@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+src/config/keys/*.pem
+logs/*.json
+demo/demo_recording.mp4
+.vscode/
+.venv/
